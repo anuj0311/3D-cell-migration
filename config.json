@@ -1,0 +1,35 @@
+{
+  "shared": {
+    "xy_um": 0.5555555555555556,
+    "z_um": 12.0,
+    "tophat_disk_radius": 30,
+    "gauss_sigma_zyx": [0.8, 1.0, 1.0],
+    "min_marker_distance_um": 7.0,
+    "min_z_span": 1,
+    "log_strong_pctl": 99.8,
+    "log_weak_pctl": 99.0,
+    "int_high_pctl": 95.0,
+    "tau_vol": 0.7,
+    "tau_app": 0.8,
+    "link_cost_cutoff": 0.66,
+    "w_dist": 0.55,
+    "w_vol": 0.10,
+    "w_app": 0.05,
+    "w_iou": 0.30,
+    "k_q": 18.0,
+    "chi2_gate": 13.8,
+    "gap_close_max_frames": 4
+  },
+  "488nm": {
+    "min_cell_volume": 153,
+    "log_sigmas_xy": [3.3, 3.9, 5.6, 6.7],
+    "max_link_distance_um": 50.0,
+    "gap_close_max_dist_um": 60.0
+  },
+  "561nm": {
+    "min_cell_volume": 249,
+    "log_sigmas_xy": [3.8, 4.4, 6.3, 7.6],
+    "max_link_distance_um": 30.0,
+    "gap_close_max_dist_um": 40.0
+  }
+}

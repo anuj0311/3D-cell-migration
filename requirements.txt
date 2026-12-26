@@ -1,0 +1,6 @@
+numpy==1.26.4
+scipy==1.16.1
+scikit-image==0.25.2
+opencv-python-headless==4.11.0.86
+tifffile==2025.6.11
+imagecodecs==2024.12.30
