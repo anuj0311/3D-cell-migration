@@ -1,6 +1,6 @@
 # 3D cell migration
 
-This Python workflow tracks T cells in collagen from 3D time-lapse microscopy. It processes the 488 nm and 561 nm channels independently and exports cell trajectories in micrometers.
+This Python pipeline uses time-lapse fluorescence microscopy images to reconstruct individual T-cell trajectories in 3D collagen matrices. It analyzes the 488 nm and 561 nm channels independently, segmenting cells in each 3D image stack and linking detections across time points. For each channel, the pipeline exports a CSV file with track IDs and cell centroid coordinates (X, Y, Z) in micrometers.
 
 ## Installation
 
