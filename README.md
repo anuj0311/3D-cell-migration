@@ -4,7 +4,7 @@ The script tracks T cells in collagen separately in the 488 nm and 561 nm channe
 
 1. [`detect()`](track.py#L75-L117) separates cells in each 3D image stack and measures their centers.
 2. [`predict()`](track.py#L138-L144) uses a Kalman filter to estimate each cell’s next position.
-3. [`cost()`](track.py#L120-L135) scores possible matches using distance (55%), bounding-box overlap (30%), volume (10%) and intensity (5%).
+3. [`cost()`](track.py#L120-L135) scores possible matches using distance, bounding-box overlap, volume and intensity.
 4. [`track()`](track.py#L156-L211) links detections across frames and assigns each track an ID.
 
 ## Run the example
